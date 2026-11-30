@@ -18,16 +18,3 @@ Landing page pessoal voltada ao desenvolvimento web, reunindo projetos interativ
 
 * **Front-end:** HTML5, CSS3, JavaScript (ES6+), Canvas API, Web Audio API
 * **Versionamento & Ambiente:** Git, GitHub, GitHub Pages, VS Code
-
----
-
-## 📂 Estrutura do Projeto
-
-```text
-Portfolio-Carlos/
-├── assets/
-│   └── img/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
