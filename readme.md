@@ -49,7 +49,7 @@ Ambiente inspirado em sistemas de linha de comando com animação Matrix feita d
 
 ## 📬 Contato
 
-* **Portfólio:** [carlosaraujo777.github.io/Portfolio-Carlos](https://carlosaraujo777.github.io/Portfolio-Carlos)
-* **GitHub:** [@carlosaraujo777](https://github.com/carlosaraujo777)
-* **e-mail** [carlinhox447@gmail.com]
-* **linkedin** [Carlos Araújo](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://carlosaraujo777.github.io/Portfolio-Carlos)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlosaraujo777)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlinhox447@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
