@@ -27,17 +27,19 @@ Aplicação meteorológica global em dark mode com mapa tático interativo.
 * **Tech Stack:** HTML5, CSS3, JavaScript (Vanilla), Open-Meteo API, Web Audio API.
 * **Destaques:** Busca inteligente de cidades, temas que mudam conforme o clima, favoritos salvos no navegador e efeitos de áudio sintetizado.
 * 🔗 **[Acessar Cyber-Weather Online](https://carlosaraujo777.github.io/cyber-weather/)**
+![Print do cyber weather](./assets/img/cyber-weather.png)
 
 ### 🚜 LogiAgro — Gestão & Logística Agrícola
 Plataforma focada em organização logística, controle operacional e visualização estratégica de dados para o setor do agronegócio.
 * 🔗 **[Acessar LogiAgro Online](https://carlosaraujo777.github.io/logiagro/)**
+![Print do Logiagro](./assets/img/LOGIAGRO.png)
 
 ### 🟩 Matrix OS — Portfólio Interativo
 Ambiente inspirado em sistemas de linha de comando com animação Matrix feita do zero.
 * **Tech Stack:** HTML, CSS, JavaScript, Canvas API.
 * **Destaques:** Efeito de chuva de código via Canvas API, histórico de comandos, autocomplete e navegação dinâmica.
 * 🔗 **[Acessar Matrix OS Online](https://carlosaraujo777.github.io/matrix-portfolio/)**
-
+![Print do Matrix OS](./assets/img/matrix-os.png)
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
