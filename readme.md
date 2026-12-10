@@ -1,21 +1,30 @@
 # 🌐 Portfólio — Carlos Alexandre
 
-> Meu cartão de visita digital na web: projetos interativos, aplicações criativas e minha evolução na tecnologia.
+Meu cartão de visita digital na web: projetos interativos, aplicações criativas e minha evolução na tecnologia.
 
-🔗 **[Acessar Portfólio Online](https://carlosaraujo777.github.io/Portfolio-Carlos)**
+🔗 **[Acessar Portfólio Online](https://carlosaraujo777.github.io/Portfolio-Carlos/)**
 
 ---
 
 ## ✨ Sobre o Projeto
-
-Landing page pessoal desenvolvida para centralizar meus principais trabalhos em **Desenvolvimento Web**, unindo código limpo, interfaces responsivas e experiências interativas que fogem do comum.
-
----
+Landing page pessoal desenvolvida para centralizar meus principais trabalhos em Desenvolvimento Web, unindo código limpo, interfaces responsivas e experiências interativas que fogem do comum. O projeto reflete minha transição de páginas estáticas para aplicações robustas com React e TypeScript.
 
 ## 🚀 Projetos em Destaque
 
+### 🖥️ NEXUS — Sistema Operacional Interativo 3D
+Ambiente imersivo que simula um sistema operacional com interface 3D, focado em experiência do usuário e micro-interações.
+* **Tech Stack:** React, TypeScript, Framer Motion, CSS.
+* **Destaques:** Efeito holográfico 3D acompanhando o mouse, tela de bloqueio com seleção de país, sistema de atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
+
+### 📝 Gerenciador de Tarefas — Full TypeScript
+Aplicação de produtividade construída com foco em tipagem estrita (zero `any`) e boas práticas de arquitetura de software.
+* **Tech Stack:** React, TypeScript, Vite.
+* **Destaques:** Tipagem forte (interfaces e union types), persistência de dados local (localStorage), filtros de status (Todas, Pendentes, Concluídas) e edição de itens. 
+* 🔗 **[Acessar App de Tarefas Online](https://carlosaraujo777.github.io/tarefas-typescript/)**
+
 ### 🌦️ Cyber-Weather 3.0 — Neo Atmosfera
 Aplicação meteorológica global em dark mode com mapa tático interativo.
+* **Tech Stack:** HTML5, CSS3, JavaScript (Vanilla), Open-Meteo API, Web Audio API.
 * **Destaques:** Busca inteligente de cidades, temas que mudam conforme o clima, favoritos salvos no navegador e efeitos de áudio sintetizado.
 * 🔗 **[Acessar Cyber-Weather Online](https://carlosaraujo777.github.io/cyber-weather/)**
 
@@ -25,6 +34,7 @@ Plataforma focada em organização logística, controle operacional e visualiza�
 
 ### 🟩 Matrix OS — Portfólio Interativo
 Ambiente inspirado em sistemas de linha de comando com animação Matrix feita do zero.
+* **Tech Stack:** HTML, CSS, JavaScript, Canvas API.
 * **Destaques:** Efeito de chuva de código via Canvas API, histórico de comandos, autocomplete e navegação dinâmica.
 * 🔗 **[Acessar Matrix OS Online](https://carlosaraujo777.github.io/matrix-portfolio/)**
 
@@ -32,24 +42,30 @@ Ambiente inspirado em sistemas de linha de comando com animação Matrix feita d
 
 ## 🛠️ Tecnologias & Ferramentas
 
-### Front-end
+**Front-end & UI:**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Canvas API](https://img.shields.io/badge/Canvas_API-000000?style=for-the-badge&logo=html5&logoColor=white)
-![Web Audio API](https://img.shields.io/badge/Web_Audio_API-4A154B?style=for-the-badge&logo=audiomack&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
-### Versionamento & Ambiente
+**Análise de Dados & BI:**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Versionamento & Ambiente:**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ---
 
 ## 📬 Contato
-
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://carlosaraujo777.github.io/Portfolio-Carlos)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlosaraujo777)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlinhox447@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
+* **GitHub:** [carlosaraujo777](https://github.com/carlosaraujo777)
+* **LinkedIn:** [Carlos Alexandre](https://www.linkedin.com/in/carlos-alexandre-dev/) *(coloca o link certo do seu)*
+* **E-mail:** seu-email-aqui@gmail.com *(coloca o seu e-mail)*
