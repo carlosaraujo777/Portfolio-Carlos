@@ -67,5 +67,5 @@ Ambiente inspirado em sistemas de linha de comando com animação Matrix feita d
 
 ## 📬 Contato
 * **GitHub:** [carlosaraujo777](https://github.com/carlosaraujo777)
-* **LinkedIn:** [Carlos Alexandre](https://www.linkedin.com/in/carlos-alexandre-dev/) *(coloca o link certo do seu)*
-* **E-mail:** seu-email-aqui@gmail.com *(coloca o seu e-mail)*
+* **LinkedIn:** [Carlos Alexandre](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
+* **E-mail:** carlinhox447@gmail.com
