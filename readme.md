@@ -15,6 +15,7 @@ Landing page pessoal desenvolvida para centralizar meus principais trabalhos em 
 Ambiente imersivo que simula um sistema operacional com interface 3D, focado em experiência do usuário e micro-interações.
 * **Tech Stack:** React, TypeScript, Framer Motion, CSS.
 * **Destaques:** Efeito holográfico 3D acompanhando o mouse, tela de bloqueio com seleção de país, sistema de atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
+* 🔗 **[Acessar NEXUS-OS](https://carlosaraujo777.github.io/nexus-os/)
 
 ### 📝 Gerenciador de Tarefas — Full TypeScript
 Aplicação de produtividade construída com foco em tipagem estrita (zero `any`) e boas práticas de arquitetura de software.
