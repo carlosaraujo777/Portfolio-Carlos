@@ -17,11 +17,15 @@ Ambiente imersivo que simula um sistema operacional com interface 3D, focado em 
 * **Destaques:** Efeito holográfico 3D acompanhando o mouse, tela de bloqueio com seleção de país, sistema de atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
 * 🔗 [Acessar NEXUS-OS](https://carlosaraujo777.github.io/nexus-os/)
 
+![Print do NEXUS](./assets/img/nexus-os.png)
+
 ### 📝 Gerenciador de Tarefas — Full TypeScript
 Aplicação de produtividade construída com foco em tipagem estrita (zero `any`) e boas práticas de arquitetura de software.
 * **Tech Stack:** React, TypeScript, Vite.
 * **Destaques:** Tipagem forte (interfaces e union types), persistência de dados local (localStorage), filtros de status (Todas, Pendentes, Concluídas) e edição de itens. 
 * 🔗 **[Acessar App de Tarefas Online](https://carlosaraujo777.github.io/tarefas-typescript/)**
+
+![Print do app de tarefas](./assets/img/tarefastypescript.png)
 
 ### 🌦️ Cyber-Weather 3.0 — Neo Atmosfera
 Aplicação meteorológica global em dark mode com mapa tático interativo.
