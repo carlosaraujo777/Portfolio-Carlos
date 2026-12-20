@@ -7,47 +7,53 @@ Meu cartão de visita digital na web: projetos interativos, aplicações criativ
 ---
 
 ## ✨ Sobre o Projeto
-Landing page pessoal desenvolvida para centralizar meus principais trabalhos em Desenvolvimento Web, unindo código limpo, interfaces responsivas e experiências interativas que fogem do comum. O projeto reflete minha transição de páginas estáticas para aplicações robustas com React e TypeScript.
+
+Landing page pessoal desenvolvida para centralizar meus principais trabalhos em **Desenvolvimento Web**, unindo código limpo, interfaces responsivas e experiências interativas que fogem do comum. O projeto reflete minha transição de páginas estáticas para aplicações mais robustas com **React** e **TypeScript**.
+
+---
 
 ## 🚀 Projetos em Destaque
 
 ### 🖥️ NEXUS — Sistema Operacional Interativo 3D
 Ambiente imersivo que simula um sistema operacional com interface 3D, focado em experiência do usuário e micro-interações.
-* **Tech Stack:** React, TypeScript, Framer Motion, CSS.
-* **Destaques:** Efeito holográfico 3D acompanhando o mouse, tela de bloqueio com seleção de país, sistema de atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
-* 🔗 [Acessar NEXUS-OS](https://carlosaraujo777.github.io/nexus-os/)
+- **Tech Stack:** React, TypeScript, Framer Motion, CSS.
+- **Destaques:** Efeito holográfico 3D acompanhando o mouse, tela de bloqueio com seleção de país, sistema de atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
+- 🔗 **[Acessar NEXUS-OS Online](https://carlosaraujo777.github.io/nexus-os/)**
 
 ![Print do NEXUS](./assets/img/nexus-os.png)
 
 ### 📝 Gerenciador de Tarefas — Full TypeScript
 Aplicação de produtividade construída com foco em tipagem estrita (zero `any`) e boas práticas de arquitetura de software.
-* **Tech Stack:** React, TypeScript, Vite.
-* **Destaques:** Tipagem forte (interfaces e union types), persistência de dados local (localStorage), filtros de status (Todas, Pendentes, Concluídas) e edição de itens. 
-* 🔗 **[Acessar App de Tarefas Online](https://carlosaraujo777.github.io/tarefas-typescript/)**
+- **Tech Stack:** React, TypeScript, Vite.
+- **Destaques:** Tipagem forte (interfaces e union types), persistência de dados local (`localStorage`), filtros de status (Todas, Pendentes, Concluídas) e edição de itens.
+- 🔗 **[Acessar App de Tarefas Online](https://carlosaraujo777.github.io/tarefas-typescript/)**
 
-![Print do app de tarefas](./assets/img/tarefastypescript.png)
+![Print do App de Tarefas](./assets/img/tarefastypescript.png)
 
 ### 🌦️ Cyber-Weather 3.0 — Neo Atmosfera
 Aplicação meteorológica global em dark mode com mapa tático interativo.
-* **Tech Stack:** HTML5, CSS3, JavaScript (Vanilla), Open-Meteo API, Web Audio API.
-* **Destaques:** Busca inteligente de cidades, temas que mudam conforme o clima, favoritos salvos no navegador e efeitos de áudio sintetizado.
-* 🔗 **[Acessar Cyber-Weather Online](https://carlosaraujo777.github.io/cyber-weather/)**
+- **Tech Stack:** HTML5, CSS3, JavaScript (Vanilla), Open-Meteo API, Web Audio API.
+- **Destaques:** Busca inteligente de cidades, temas que mudam conforme o clima, favoritos salvos no navegador e efeitos de áudio sintetizado.
+- 🔗 **[Acessar Cyber-Weather Online](https://carlosaraujo777.github.io/cyber-weather/)**
 
-![Print do cyber weather](./assets/img/cyber-weather.png)
+![Print do Cyber-Weather](./assets/img/cyber-weather.png)
 
 ### 🚜 LogiAgro — Gestão & Logística Agrícola
 Plataforma focada em organização logística, controle operacional e visualização estratégica de dados para o setor do agronegócio.
-* 🔗 **[Acessar LogiAgro Online](https://carlosaraujo777.github.io/logiagro/)**
+- **Tech Stack:** *(adicione aqui as tecnologias usadas)*
+- **Destaques:** Organização logística, controle operacional e visão estratégica para o agro.
+- 🔗 **[Acessar LogiAgro Online](https://carlosaraujo777.github.io/logiagro/)**
 
-![Print do Logiagro](./assets/img/LOGIAGRO.png)
+![Print do LogiAgro](./assets/img/LOGIAGRO.png)
 
 ### 🟩 Matrix OS — Portfólio Interativo
 Ambiente inspirado em sistemas de linha de comando com animação Matrix feita do zero.
-* **Tech Stack:** HTML, CSS, JavaScript, Canvas API.
-* **Destaques:** Efeito de chuva de código via Canvas API, histórico de comandos, autocomplete e navegação dinâmica.
-* 🔗 **[Acessar Matrix OS Online](https://carlosaraujo777.github.io/matrix-portfolio/)**
+- **Tech Stack:** HTML5, CSS3, JavaScript, Canvas API.
+- **Destaques:** Efeito de chuva de código via Canvas API, histórico de comandos, autocomplete e navegação dinâmica.
+- 🔗 **[Acessar Matrix OS Online](https://carlosaraujo777.github.io/matrix-portfolio/)**
 
 ![Print do Matrix OS](./assets/img/matrix-os.png)
+
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
@@ -76,6 +82,7 @@ Ambiente inspirado em sistemas de linha de comando com animação Matrix feita d
 ---
 
 ## 📬 Contato
-* **GitHub:** [carlosaraujo777](https://github.com/carlosaraujo777)
-* **LinkedIn:** [Carlos Alexandre](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
-* **E-mail:** carlinhox447@gmail.com
+
+- **GitHub:** [carlosaraujo777](https://github.com/carlosaraujo777)
+- **LinkedIn:** [Carlos Alexandre](https://www.linkedin.com/in/carlos-araujo-852b5b277/)
+- **E-mail:** [carlinhox447@gmail.com](mailto:carlinhox447@gmail.com)
