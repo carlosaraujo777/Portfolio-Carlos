@@ -46,8 +46,6 @@ Plataforma focada em organização logística, controle operacional e visualiza�
 
 ![Print do LogiAgro](./assets/img/LOGIAGRO.png)
 
-![Print do LogiAgro](./assets/img/LOGIAGRO.png)
-
 ### 🟩 Matrix OS — Portfólio Interativo
 Ambiente inspirado em sistemas de linha de comando com animação Matrix feita do zero.
 - **Tech Stack:** HTML5, CSS3, JavaScript, Canvas API.
