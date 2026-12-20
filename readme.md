@@ -40,9 +40,11 @@ Aplicação meteorológica global em dark mode com mapa tático interativo.
 
 ### 🚜 LogiAgro — Gestão & Logística Agrícola
 Plataforma focada em organização logística, controle operacional e visualização estratégica de dados para o setor do agronegócio.
-- **Tech Stack:** *(adicione aqui as tecnologias usadas)*
-- **Destaques:** Organização logística, controle operacional e visão estratégica para o agro.
+- **Tech Stack:** HTML5, CSS3, JavaScript (Vanilla).
+- **Destaques:** Interface responsiva para gestão de operações agrícolas, organização de rotas/entregas e acompanhamento visual de indicadores operacionais.
 - 🔗 **[Acessar LogiAgro Online](https://carlosaraujo777.github.io/logiagro/)**
+
+![Print do LogiAgro](./assets/img/LOGIAGRO.png)
 
 ![Print do LogiAgro](./assets/img/LOGIAGRO.png)
 
