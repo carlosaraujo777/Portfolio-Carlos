@@ -266,7 +266,7 @@ body {
 .project-card:hover .project-image img {
   transform: scale(1.03);
 }
-/* Card em destaque ocupando toda a linha inferior */
+
 /* Card em destaque ocupando toda a largura com imagem grande em cima e texto embaixo */
 .project-card-featured {
   grid-column: 1 / -1;
@@ -311,6 +311,12 @@ body {
   font-size: 0.93rem;
   margin-bottom: 18px;
   flex: 1;
+}
+
+.project-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+  color: var(--accent);
 }
 
 .tags {
@@ -437,18 +443,65 @@ body {
   font-size: 0.88rem;
 }
 
-@media (max-width: 768px) {
-  .projects-grid,
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
+.menu-toggle {
+  display: none;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.menu-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 @media (max-width: 640px) {
-  .nav-links a:not(.btn-nav) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
     display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 24px 20px;
+    background: rgba(11, 15, 23, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 12px 4px;
+    border-bottom: 1px solid rgba(31, 41, 55, 0.6);
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  .btn-nav {
+    margin-top: 10px;
+    text-align: center;
   }
 }
+
 /* Emblemas coloridos de tecnologias */
 .skills-stack {
   display: grid;
@@ -487,6 +540,28 @@ body {
 }
 
 /* Cores de cada tecnologia */
+.badge-react {
+  background: #20232a;
+  color: #61dafb;
+  border: 1px solid rgba(97, 218, 251, 0.35);
+}
+
+.badge-ts {
+  background: #007acc;
+  color: #ffffff;
+}
+
+.badge-vite {
+  background: #646cff;
+  color: #ffd62e;
+}
+
+.badge-framer {
+  background: #18181b;
+  color: #f4f4f5;
+  border: 1px solid rgba(244, 244, 245, 0.25);
+}
+
 .badge-powerbi {
   background: #f2c811;
   color: #111827;
@@ -552,4 +627,127 @@ body {
 .badge-vscode {
   background: #007acc;
   color: #ffffff;
+}
+/* Camada futurista (grid sutil + glow ambiente) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.14), transparent 42%),
+    radial-gradient(circle at 85% 24%, rgba(34, 211, 238, 0.08), transparent 45%),
+    linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Ponto pulsante no badge de disponibilidade */
+.badge-status {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 0 24px rgba(52, 211, 153, 0.14);
+}
+
+/* Brilho holográfico discreto nos cards */
+.project-card {
+  position: relative;
+  box-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: 14px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.35), 0 0 28px rgba(56, 189, 248, 0.12);
+}
+
+.project-card:hover::after {
+  opacity: 1;
+}
+
+/* Linha de destaque no topo do card em destaque */
+.project-card-featured {
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+/* Respeita quem prefere menos animação */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .project-card,
+  .project-card::after,
+  .project-image img,
+  .btn,
+  .tech-badge {
+    transition: none !important;
+  }
+}
+/* Variáveis atualizadas pelo mouse no JS */
+:root {
+  --mouse-x: 50vw;
+  --mouse-y: 30vh;
+  --parallax-x: 0px;
+  --parallax-y: 0px;
+}
+
+/* Luz suave que segue o cursor no fundo */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(
+    520px circle at var(--mouse-x) var(--mouse-y),
+    rgba(56, 189, 248, 0.12),
+    transparent 60%
+  );
+  transition: opacity 0.3s ease;
+}
+
+/* Parallax sutil no conteúdo do Hero */
+.hero-content {
+  transform: translate3d(var(--parallax-x), var(--parallax-y), 0);
+  transition: transform 0.15s ease-out;
+  will-change: transform;
+}
+
+/* Desliga o efeito no celular/touch e para quem prefere menos movimento */
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  body::after {
+    display: none;
+  }
+
+  .hero-content {
+    transform: none !important;
+  }
+}
+/* Barra de progresso de rolagem estilo HUD */
+.scroll-hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 200;
+  background: rgba(56, 189, 248, 0.08);
+  pointer-events: none;
+}
+
+.scroll-hud-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #0ea5e9, #38bdf8, #34d399);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.75);
+  transition: width 0.08s linear;
 }

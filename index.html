@@ -10,11 +10,24 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="scroll-hud" aria-hidden="true">
+  <div class="scroll-hud-bar" id="scrollHudBar"></div>
+</div>
   <!-- Navegação -->
+<!-- Navegação -->
   <header class="navbar">
     <div class="container nav-content">
       <a href="#" class="logo">CA<span>.</span></a>
-      <nav class="nav-links">
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        ☰
+      </button>
+      <nav id="nav-links" class="nav-links">
         <a href="#projetos">Projetos</a>
         <a href="#skills">Tecnologias</a>
         <a href="#trajetoria">Trajetória</a>
@@ -27,11 +40,11 @@
   <section class="hero">
     <div class="container hero-content">
       <span class="badge-status">● Disponível para oportunidades remotas</span>
-    <h1>Carlos Alexandre</h1>
-<h2>Desenvolvedor Web</h2>
-<p class="hero-desc">
-  Construo aplicações e interfaces web interativas, com foco em JavaScript, arquitetura limpa e experiências digitais funcionais. Formado em Tecnologia em Agrocomputação.
-</p>
+      <h1>Carlos Alexandre</h1>
+      <h2>Desenvolvedor Web</h2>
+      <p class="hero-desc">
+        Construo aplicações e interfaces web interativas com React, TypeScript e JavaScript, com foco em arquitetura limpa e experiências digitais funcionais. Formado em Tecnologia em Agrocomputação.
+      </p>
       <div class="hero-actions">
         <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
         <a href="mailto:carlinhox447@gmail.com" class="btn btn-secondary">carlinhox447@gmail.com</a>
@@ -47,7 +60,6 @@
   </section>
 
   <!-- Projetos -->
- <!-- Projetos -->
   <section id="projetos" class="section">
     <div class="container">
       <div class="section-header">
@@ -57,7 +69,55 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Projeto 1: Cyber-Weather -->
+        <!-- Destaque: NEXUS-OS -->
+        <article class="project-card project-card-featured">
+          <div class="project-image">
+            <img src="assets/img/nexus-os.png" alt="Preview NEXUS — Sistema Operacional Interativo 3D" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">🖥️ NEXUS-OS 3D</div>
+          </div>
+          <div class="project-body">
+            <h4>NEXUS — Sistema Operacional Interativo 3D</h4>
+            <p>
+              Ambiente imersivo que simula um sistema operacional com interface 3D, efeito holográfico acompanhando o mouse, tela de bloqueio com seleção de país, atmosfera dinâmica, janelas gerenciáveis (Dock) e modo focado para direção (Nexus Drive).
+            </p>
+            <div class="tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Framer Motion</span>
+              <span>CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://carlosaraujo777.github.io/nexus-os/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
+              <a href="https://github.com/carlosaraujo777/nexus-os" target="_blank" rel="noopener noreferrer">Código GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 2: Gerenciador de Tarefas -->
+        <article class="project-card">
+          <div class="project-image">
+            <img src="assets/img/tarefastypescript.png" alt="Preview Gerenciador de Tarefas Full TypeScript" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="img-fallback">📝 TAREFAS TYPESCRIPT</div>
+          </div>
+          <div class="project-body">
+            <h4>Gerenciador de Tarefas — Full TypeScript</h4>
+            <p>
+              Aplicação de produtividade construída com foco em tipagem estrita (zero <code>any</code>), persistência em localStorage, filtros de status (Todas, Pendentes, Concluídas) e edição de itens.
+            </p>
+            <div class="tags">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Vite</span>
+              <span>localStorage</span>
+            </div>
+            <div class="project-links">
+              <a href="https://carlosaraujo777.github.io/tarefas-typescript/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
+              <a href="https://github.com/carlosaraujo777/tarefas-typescript" target="_blank" rel="noopener noreferrer">Código GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 3: Cyber-Weather -->
         <article class="project-card">
           <div class="project-image">
             <img src="assets/img/cyber-weather.png" alt="Preview Cyber-Weather 3.0" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -82,7 +142,7 @@
           </div>
         </article>
 
-        <!-- Projeto 2: LogiAgro -->
+        <!-- Projeto 4: LogiAgro -->
         <article class="project-card">
           <div class="project-image">
             <img src="assets/img/LOGIAGRO.png" alt="Preview LogiAgro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
@@ -100,14 +160,14 @@
               <span>Agrocomputação</span>
             </div>
             <div class="project-links">
-            <a href="https://carlosaraujo777.github.io/logiagro/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
+              <a href="https://carlosaraujo777.github.io/logiagro/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
               <a href="https://github.com/carlosaraujo777" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
             </div>
           </div>
         </article>
 
-        <!-- Projeto 3: Matrix OS (ocupa toda a linha inferior) -->
-        <article class="project-card project-card-featured">
+        <!-- Projeto 5: Matrix OS -->
+        <article class="project-card">
           <div class="project-image">
             <img src="assets/img/matrix-os.png" alt="Preview Matrix OS" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">💻 MATRIX OS TERMINAL</div>
@@ -124,7 +184,7 @@
               <span>CSS3</span>
             </div>
             <div class="project-links">
-                <a href="https://carlosaraujo777.github.io/matrix-portfolio/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
+              <a href="https://carlosaraujo777.github.io/matrix-portfolio/" target="_blank" rel="noopener noreferrer">Acessar Site ↗</a>
               <a href="https://github.com/carlosaraujo777" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
             </div>
           </div>
@@ -134,16 +194,29 @@
   </section>
 
   <!-- Tecnologias -->
-  <!-- Tecnologias -->
   <section id="skills" class="section section-alt">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Stack Técnica</span>
         <h3>Tecnologias &amp; Ferramentas</h3>
-        <p>Ferramentas que uso no dia a dia para análise de dados, automação e desenvolvimento web.</p>
+        <p>Ferramentas que uso no dia a dia para desenvolvimento web, análise de dados e automação.</p>
       </div>
 
       <div class="skills-stack">
+        <div class="skill-group">
+          <h4>Desenvolvimento &amp; Web</h4>
+          <div class="badges-row">
+            <span class="tech-badge badge-react">⚛️ REACT</span>
+            <span class="tech-badge badge-ts">📘 TYPESCRIPT</span>
+            <span class="tech-badge badge-js">⚡ JAVASCRIPT</span>
+            <span class="tech-badge badge-html">🌐 HTML5</span>
+            <span class="tech-badge badge-css">🎨 CSS3</span>
+            <span class="tech-badge badge-vite">⚡ VITE</span>
+            <span class="tech-badge badge-framer">✨ FRAMER MOTION</span>
+            <span class="tech-badge badge-streamlit">🚀 STREAMLIT</span>
+          </div>
+        </div>
+
         <div class="skill-group">
           <h4>Análise de Dados &amp; BI</h4>
           <div class="badges-row">
@@ -153,16 +226,6 @@
             <span class="tech-badge badge-sql">🗄️ SQL</span>
             <span class="tech-badge badge-excel">📊 EXCEL</span>
             <span class="tech-badge badge-plotly">📈 PLOTLY</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4>Desenvolvimento &amp; Web</h4>
-          <div class="badges-row">
-            <span class="tech-badge badge-html">🌐 HTML5</span>
-            <span class="tech-badge badge-css">🎨 CSS3</span>
-            <span class="tech-badge badge-js">⚡ JAVASCRIPT</span>
-            <span class="tech-badge badge-streamlit">🚀 STREAMLIT</span>
           </div>
         </div>
 
@@ -177,6 +240,7 @@
       </div>
     </div>
   </section>
+
   <!-- Trajetória -->
   <section id="trajetoria" class="section">
     <div class="container">
