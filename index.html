@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Carlos Alexandre — Desenvolvedor Web e Analista de Dados. Projetos com React, TypeScript, JavaScript, Python e Power BI." />
   <title>Carlos Alexandre | Desenvolvedor Web</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,10 +12,10 @@
 </head>
 <body>
   <div class="scroll-hud" aria-hidden="true">
-  <div class="scroll-hud-bar" id="scrollHudBar"></div>
-</div>
+    <div class="scroll-hud-bar" id="scrollHudBar"></div>
+  </div>
+
   <!-- Navegação -->
-<!-- Navegação -->
   <header class="navbar">
     <div class="container nav-content">
       <a href="#" class="logo">CA<span>.</span></a>
@@ -41,7 +42,7 @@
     <div class="container hero-content">
       <span class="badge-status">● Disponível para oportunidades remotas</span>
       <h1>Carlos Alexandre</h1>
-      <h2>Desenvolvedor Web</h2>
+      <h2>Desenvolvedor Web &amp; Análise de Dados</h2>
       <p class="hero-desc">
         Construo aplicações e interfaces web interativas com React, TypeScript e JavaScript, com foco em arquitetura limpa e experiências digitais funcionais. Formado em Tecnologia em Agrocomputação.
       </p>
@@ -68,9 +69,24 @@
         <p>Aplicações web interativas, sistemas temáticos e soluções voltadas para o agronegócio.</p>
       </div>
 
+      <div class="project-filters" role="group" aria-label="Filtrar projetos por categoria">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+          Todos
+        </button>
+        <button type="button" class="filter-btn" data-filter="react-ts" aria-pressed="false">
+          React &amp; TS
+        </button>
+        <button type="button" class="filter-btn" data-filter="web-api" aria-pressed="false">
+          Web &amp; API
+        </button>
+        <button type="button" class="filter-btn" data-filter="dados" aria-pressed="false">
+          Dados
+        </button>
+      </div>
+
       <div class="projects-grid">
         <!-- Destaque: NEXUS-OS -->
-        <article class="project-card project-card-featured">
+        <article class="project-card project-card-featured" data-category="react-ts">
           <div class="project-image">
             <img src="assets/img/nexus-os.png" alt="Preview NEXUS — Sistema Operacional Interativo 3D" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">🖥️ NEXUS-OS 3D</div>
@@ -94,7 +110,7 @@
         </article>
 
         <!-- Projeto 2: Gerenciador de Tarefas -->
-        <article class="project-card">
+        <article class="project-card" data-category="react-ts">
           <div class="project-image">
             <img src="assets/img/tarefastypescript.png" alt="Preview Gerenciador de Tarefas Full TypeScript" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">📝 TAREFAS TYPESCRIPT</div>
@@ -118,7 +134,7 @@
         </article>
 
         <!-- Projeto 3: Cyber-Weather -->
-        <article class="project-card">
+        <article class="project-card" data-category="web-api">
           <div class="project-image">
             <img src="assets/img/cyber-weather.png" alt="Preview Cyber-Weather 3.0" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">🌐 CYBER-WEATHER 3.0</div>
@@ -126,12 +142,13 @@
           <div class="project-body">
             <h4>Cyber-Weather 3.0 — Neo Atmosfera</h4>
             <p>
-              Aplicação meteorológica global com mapa tático interativo em dark mode, busca inteligente de cidades, temas dinâmicos por clima, favoritos persistentes e áudio sintetizado.
+              Aplicação meteorológica global em dark mode com mapa tático interativo, gráfico de 24h, alternância °C/°F, radar animado, busca inteligente de cidades, favoritos persistentes e áudio sintetizado.
             </p>
             <div class="tags">
               <span>HTML5</span>
               <span>CSS3</span>
               <span>JavaScript</span>
+              <span>Leaflet.js</span>
               <span>Open-Meteo API</span>
               <span>Web Audio API</span>
             </div>
@@ -143,7 +160,7 @@
         </article>
 
         <!-- Projeto 4: LogiAgro -->
-        <article class="project-card">
+        <article class="project-card" data-category="web-api dados">
           <div class="project-image">
             <img src="assets/img/LOGIAGRO.png" alt="Preview LogiAgro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">🚜 LOGIAGRO</div>
@@ -167,7 +184,7 @@
         </article>
 
         <!-- Projeto 5: Matrix OS -->
-        <article class="project-card">
+        <article class="project-card" data-category="web-api">
           <div class="project-image">
             <img src="assets/img/matrix-os.png" alt="Preview Matrix OS" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="img-fallback">💻 MATRIX OS TERMINAL</div>
